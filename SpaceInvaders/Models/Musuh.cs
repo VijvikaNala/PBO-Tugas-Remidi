@@ -8,6 +8,14 @@ namespace SpaceInvaders.Models
         protected float Kecepatan;
         protected int ArahGerak;
 
+        public virtual void TerimaDamage(int damage)
+        {
+            if (damage <= 0 || !IsActive)
+            return;
+
+            IsActive = false;
+        }
+
         // Constructor
         protected Musuh(
             float x,

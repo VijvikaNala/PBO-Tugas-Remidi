@@ -14,6 +14,15 @@ namespace SpaceInvaders.Models
             get { return _hp; }
         }
 
+        public void BatasiPosisi(float lebarLayar)
+        {
+            if (X < 0)
+            X = 0;
+
+            if (X + Width > lebarLayar)
+            X = lebarLayar - Width;
+        }
+
         // Constructor
         public Pemain(float x, float y, int width, int height)
             : base(x, y, width, height)

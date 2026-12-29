@@ -19,6 +19,11 @@ namespace SpaceInvaders.Models
             get { return new RectangleF(X, Y, Width, Height); }
         }
 
+        public void SetTidakAktif()
+        {
+            IsActive = false;
+        }
+
         // Constructor
         protected ObjekGame(float x, float y, int width, int height)
         {

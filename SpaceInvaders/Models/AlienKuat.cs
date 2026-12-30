@@ -20,7 +20,7 @@ namespace SpaceInvaders.Models
         }
 
         // Mengurangi HP ketika terkena tembakan
-        public void TerimaDamage(int damage)
+        public override void TerimaDamage(int damage)
         {
             if (damage <= 0 || !IsActive)
                 return;

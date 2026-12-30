@@ -33,7 +33,7 @@ namespace SpaceInvaders.Models
         public void BalikArah()
         {
             ArahGerak *= -1;
-            Y += 20;
+            Y += 15;
         }
 
         // Implementasi Update dari ObjekGame
